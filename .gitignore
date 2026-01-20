@@ -1,0 +1,83 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# PyQt / Qt
+# =========================
+*.ui.autosave
+*.qrc.autosave
+*.qmlc
+*.jsc
+*.pro.user
+moc_*.cpp
+ui_*.py
+qrc_*.py
+
+# Qt Creator
+*.pro.user.*
+
+# =========================
+# PyInstaller
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+*.lock
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Packaging / Distribution
+# =========================
+*.exe
+*.msi
+*.zip
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
