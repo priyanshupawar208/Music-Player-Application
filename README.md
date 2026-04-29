@@ -32,4 +32,4 @@ QMediaPlayer for handling audio playback
 
 📂 How It Works
 
-Once launched, the player initializes the UI and waits for the user to upload a music file. After selecting a track, the player automatically begins playback while updating the UI (timestamps, slider, icons). Users can control playback using the footer buttons.
+Once launched, the player initializes the UI and waits for the user to upload a music file. After selecting a track, the player automatically begins playback while updating the UI (timestamps, slider, icons). Users can control playback using the footer buttons and progress bar.
